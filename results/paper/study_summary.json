@@ -1,0 +1,102 @@
+{
+ "papers": 45,
+ "samples": 41,
+ "fmri": 44,
+ "pet": 1,
+ "years": [
+  1999,
+  2025
+ ],
+ "n_autistic": 753,
+ "n_comparison": 777,
+ "merged": {
+  "M_108_370": [
+   "Gaffrey 2007",
+   "Shen 2012"
+  ],
+  "M_1554_1563": [
+   "Graves 2022",
+   "McCabe 2025"
+  ],
+  "M_3035_1550": [
+   "Tesink 2009",
+   "Tesink 2011"
+  ],
+  "M_822_808": [
+   "Chen 2016",
+   "Fan 2021"
+  ]
+ },
+ "C1": {
+  "studies": 29,
+  "with_peaks": 29,
+  "null": 0,
+  "peaks": 607,
+  "n1": 515,
+  "n2": null,
+  "age_mean": 20.45931034482758,
+  "age_sd": 7.376642640812031,
+  "age_min": 10.9,
+  "age_max": 36.0,
+  "age_median": 20.3,
+  "under18": 13,
+  "age_gap": [
+   15.46,
+   19.51
+  ],
+  "spoken": 18,
+  "written": 11,
+  "modality_mixed": 0,
+  "corr": {
+   "mod_age": -0.08243278494321815
+  }
+ },
+ "C2": {
+  "studies": 30,
+  "with_peaks": 30,
+  "null": 0,
+  "peaks": 686,
+  "n1": 537,
+  "n2": null,
+  "age_mean": 20.36866666666667,
+  "age_sd": 7.835079707507034,
+  "age_min": 10.6,
+  "age_max": 34.0,
+  "age_median": 20.115000000000002,
+  "under18": 14,
+  "age_gap": [
+   15.7,
+   18.93
+  ],
+  "spoken": 19,
+  "written": 11,
+  "modality_mixed": 0,
+  "corr": {
+   "mod_age": -0.15511533757330193
+  }
+ },
+ "between": {
+  "studies": 30,
+  "with_peaks": 23,
+  "null": 7,
+  "peaks": 212,
+  "n1": 546,
+  "n2": 561,
+  "age_mean": 20.790333333333333,
+  "age_sd": 8.032020608630885,
+  "age_min": 10.1,
+  "age_max": 36.62,
+  "age_median": 21.215,
+  "under18": 13,
+  "age_gap": [
+   15.55,
+   20.8
+  ],
+  "spoken": 16,
+  "written": 14,
+  "modality_mixed": 0,
+  "corr": {
+   "mod_age": 0.15402653174031292
+  }
+ }
+}

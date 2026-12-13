@@ -1,0 +1,19 @@
+report_id,report,found_by_database_search,status,syntheses
+772,Anderson 2010,yes,included,Herringshaw 2016; Tryfon 2018
+3002,Bednarz 2017,no,excluded,Larson 2025; Phan 2021
+3003,Catarino 2011,yes,included,Herringshaw 2016
+822,Chen 2016,yes,included,Phan 2021
+1635,Chouinard 2017,yes,included,Cheng 2026; Duvall 2023; Larson 2025
+3001,Colich 2012,yes,excluded,Cheng 2026; Herringshaw 2016; Hua 2024; Tryfon 2018
+3007,Doyle-Thomas 2013,no,included,Hua 2024; Tryfon 2018
+3008,Eigsti 2012,yes,included,Herringshaw 2016; Tryfon 2018
+3009,Eyler 2012,yes,excluded,Herringshaw 2016; Li 2022; Tryfon 2018
+3011,Gebauer 2014,no,included,Tryfon 2018
+3013,Green 2018,no,included,Hua 2024
+3021,Knaus 2010,no,excluded,Li 2022; Phan 2021
+3023,Leipold 2023,yes,included,Hua 2024
+3024,Lo 2013,no,excluded,Phan 2021
+3027,Moseley 2014,no,excluded,Herringshaw 2016
+3030,Redcay 2008,yes,excluded,Herringshaw 2016; Philip 2012; Tryfon 2018
+3031,Schelinski 2016,no,included,Tryfon 2018
+3035,Tesink 2009,yes,included,Duvall 2023; Herringshaw 2016; Hua 2024

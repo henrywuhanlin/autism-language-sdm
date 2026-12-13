@@ -1,0 +1,52 @@
+C1 intercept: 36.4% of the mask, 55.3% of it left
+C2 intercept: 42.1% of the mask, 56.3% of it left
+between  intercept   +1 R TP           3,376 mm3 near cluster  6 (<18 2, adult 4; spoken 3, written 3); near peak: 
+between  intercept   +2 L SFG            536 mm3 near cluster  4 (<18 1, adult 3; spoken 2, written 2); near peak: Eigsti_2012 (7 mm, t inf), Gaffrey_2007_Shen_2012 (5 mm, t 7.5), Kana_2006 (9 mm, t 3.1), Schelinski_2016 (6 mm, t 3.8)
+between  intercept   +3 R MTG            368 mm3 near cluster  3 (<18 1, adult 2; spoken 1, written 2); near peak: Chouinard_2017 (10 mm, t inf), Han_2014 (2 mm, t 4.4), Mizuno_2011 (7 mm, t 3.9)
+between  intercept   +4 R PCUN           168 mm3 near cluster  4 (<18 0, adult 4; spoken 1, written 3); near peak: Gaffrey_2007_Shen_2012 (9 mm, t 6.0), Gebauer_2014 (10 mm, t 3.6), Kana_2006 (4 mm, t 3.2)
+between  intercept   -1 L mSTG        43,920 mm3 near cluster 12 (<18 6, adult 6; spoken 8, written 4); near peak: Moseley_2015 (8 mm, t -inf), ScottVanZeeland_2010 (8 mm, t -5.0)
+between  intercept   -2 L CAU          1,856 mm3 near cluster  3 (<18 1, adult 2; spoken 1, written 2); near peak: Moseley_2015 (4 mm, t -inf)
+between  intercept   -3 R SFG            240 mm3 near cluster  2 (<18 1, adult 1; spoken 1, written 1); near peak: Moseley_2015 (6 mm, t -inf), ScottVanZeeland_2010 (8 mm, t -3.6)
+between  intercept   -4 R CAU            200 mm3 near cluster  2 (<18 1, adult 1; spoken 1, written 1); near peak: Lai_2012 (6 mm, t -3.2), Moseley_2015 (8 mm, t -inf)
+between  intercept   -5 L SMA            104 mm3 near cluster  3 (<18 1, adult 2; spoken 1, written 2); near peak: Kana_2006 (5 mm, t -4.0), Moseley_2015 (3 mm, t -4.7)
+between  modality    -1 L mSTG         2,344 mm3 near cluster  3 (<18 2, adult 1; spoken 3, written 0); near peak: 
+between  modality    -2 L PCC          2,112 mm3 near cluster  6 (<18 3, adult 3; spoken 2, written 4); near peak: DoyleThomas_2013 (7 mm, t -4.1), Mizuno_2011 (7 mm, t 4.0)
+between  age         +1 R mSTG         6,552 mm3 near cluster  6 (<18 3, adult 3; spoken 5, written 1); near peak: 
+between  age         +2 R CUN          3,248 mm3 near cluster  7 (<18 1, adult 6; spoken 3, written 4); near peak: Gaffrey_2007_Shen_2012 (9 mm, t 6.0), Kana_2006 (6 mm, t 3.2)
+C1       intercept   +1 L IFG (pt)   563,728 mm3 near cluster 29 (<18 13, adult 16; spoken 18, written 11); near peak: Anderson_2010 (4 mm, t 7.5), Catarino_2011 (8 mm, t 7.8), Chouinard_2017 (7 mm, t 3.7), Gaffrey_2007_Shen_2012 (7 mm, t 6.6), Groen_2010 (8 mm, t 7.8), Hubbard_2012 (7 mm, t 4.9), Kleinhans_2008 (8 mm, t inf), Mason_2008 (6 mm, t 7.0), Schelinski_2023 (5 mm, t 5.6), Tesink_2009_Tesink_2011 (4 mm, t 6.0), Wang_2007 (5 mm, t 3.2)
+C1       intercept   +2 R ANG            160 mm3 near cluster  3 (<18 1, adult 2; spoken 1, written 2); near peak: Mason_2008 (10 mm, t 4.7), Murdaugh_2016 (4 mm, t 4.4), Schelinski_2023 (6 mm, t 4.0)
+C1       modality    +1 R RolOp       51,184 mm3 near cluster 18 (<18 7, adult 11; spoken 15, written 3); near peak: Green_2018 (10 mm, t 17.4), Hernandez_2020 (4 mm, t 6.3), Schelinski_2016 (10 mm, t 5.4), ScottVanZeeland_2010 (8 mm, t 5.5), Wang_2006 (10 mm, t 6.4)
+C1       modality    +2 L pSTG        22,592 mm3 near cluster 18 (<18 9, adult 9; spoken 16, written 2); near peak: Anderson_2010 (5 mm, t 6.9), Hernandez_2020 (4 mm, t 5.0), Muller_1999 (10 mm, t 24.3), Schelinski_2023 (6 mm, t 8.2), ScottVanZeeland_2010 (2 mm, t 4.7), Wang_2007 (3 mm, t 3.4)
+C1       modality    +3 L TP             152 mm3 near cluster  4 (<18 2, adult 2; spoken 4, written 0); near peak: Hernandez_2020 (7 mm, t 7.1), Ross_2024 (10 mm, t 4.2), Wang_2006 (9 mm, t 5.5)
+C1       age         +1 L INS          3,344 mm3 near cluster 11 (<18 1, adult 10; spoken 7, written 4); near peak: Catarino_2011 (7 mm, t 6.8), Kleinhans_2008 (5 mm, t inf), Schelinski_2016 (3 mm, t 5.8), Schelinski_2023 (2 mm, t 5.9)
+C1       age         +2 L CB VI        3,112 mm3 near cluster  7 (<18 1, adult 6; spoken 4, written 3); near peak: Mizuno_2011 (6 mm, t 16.5), Schelinski_2016 (6 mm, t 5.3), Schelinski_2023 (9 mm, t 5.0)
+C1       age         -1 R aSTG         3,584 mm3 near cluster  8 (<18 7, adult 1; spoken 8, written 0); near peak: Green_2018 (10 mm, t 13.3), Groen_2010 (8 mm, t 9.5), Hubbard_2012 (9 mm, t 10.6), Wang_2007 (4 mm, t 5.5)
+C1       age         -2 L TP             128 mm3 near cluster  4 (<18 2, adult 2; spoken 4, written 0); near peak: Hernandez_2020 (8 mm, t 7.1), Ross_2024 (10 mm, t 4.2), Wang_2006 (10 mm, t 5.5)
+C2       intercept   +1 L IFG (pt)   559,688 mm3 near cluster 30 (<18 14, adult 16; spoken 19, written 11); near peak: Anderson_2010 (6 mm, t 8.7), Fan_2021_Chen_2016 (9 mm, t 9.2), Gaffrey_2007_Shen_2012 (6 mm, t 8.1), Harris_2006 (10 mm, t inf), Kana_2017 (4 mm, t 4.5), Knaus_2008 (9 mm, t 6.5), Mason_2008 (3 mm, t 6.2), Murdaugh_2016 (4 mm, t 5.3), Ross_2024 (4 mm, t 4.6), Tesink_2009_Tesink_2011 (8 mm, t 6.1), Wang_2007 (9 mm, t 3.6)
+C2       intercept   +2 L mSFG        92,184 mm3 near cluster 25 (<18 11, adult 14; spoken 15, written 10); near peak: Green_2018 (8 mm, t 6.0), Hernandez_2020 (5 mm, t 7.7), Kana_2017 (4 mm, t 7.6), Mason_2008 (9 mm, t 4.3), Ross_2024 (7 mm, t 3.8), Tesink_2009_Tesink_2011 (6 mm, t 5.0), Wang_2006 (8 mm, t 5.3), Wang_2007 (3 mm, t 4.0)
+C2       modality    +1 R mSTS        31,800 mm3 near cluster 17 (<18 10, adult 7; spoken 16, written 1); near peak: Hernandez_2020 (4 mm, t 6.8), Schelinski_2023 (6 mm, t 7.5), Wang_2006 (8 mm, t 3.1), Wang_2007 (8 mm, t 12.6)
+C2       modality    +2 L MTG         31,440 mm3 near cluster 23 (<18 12, adult 11; spoken 18, written 5); near peak: Anderson_2010 (7 mm, t 17.3), Hernandez_2020 (4 mm, t 10.6), Ross_2024 (9 mm, t 11.4), Schelinski_2016 (4 mm, t 12.7), Schelinski_2023 (6 mm, t 10.4), ScottVanZeeland_2010 (2 mm, t 6.4), Wang_2006 (7 mm, t 10.2), Wang_2007 (4 mm, t 5.9)
+C2       modality    -1 R SMA          2,264 mm3 near cluster 12 (<18 4, adult 8; spoken 4, written 8); near peak: Murdaugh_2016 (0 mm, t 5.2), Tesink_2009_Tesink_2011 (9 mm, t 4.6)
+C2       age         +1 R CB VIII     29,512 mm3 near cluster 11 (<18 2, adult 9; spoken 8, written 3); near peak: Tesink_2009_Tesink_2011 (9 mm, t 5.0)
+between intercept +1: 7 maxima; studies near most maxima: Kleinhans_2008 2, Gaffrey_2007_Shen_2012 1, ScottVanZeeland_2010 1
+between intercept +2: 1 maxima; studies near most maxima: Eigsti_2012 1, Gaffrey_2007_Shen_2012 1, Kana_2006 1, Schelinski_2016 1
+between intercept +3: 1 maxima; studies near most maxima: Chouinard_2017 1, Han_2014 1, Mizuno_2011 1
+between intercept +4: 1 maxima; studies near most maxima: Gaffrey_2007_Shen_2012 1, Gebauer_2014 1, Kana_2006 1
+between intercept -1: 25 maxima; studies near most maxima: Moseley_2015 13, Lai_2012 5, Kana_2006 5, ScottVanZeeland_2010 4
+between intercept -2: 4 maxima; studies near most maxima: Moseley_2015 3, Lai_2012 2, Kana_2006 1
+between intercept -3: 1 maxima; studies near most maxima: Moseley_2015 1, ScottVanZeeland_2010 1
+between intercept -4: 1 maxima; studies near most maxima: Lai_2012 1, Moseley_2015 1
+between intercept -5: 1 maxima; studies near most maxima: Kana_2006 1, Moseley_2015 1
+between intercept   +1   422 voxels,   422 in the within-group activation maps
+between intercept   +2    67 voxels,     5 in the within-group activation maps
+between intercept   +3    46 voxels,    43 in the within-group activation maps
+between intercept   +4    21 voxels,     0 in the within-group activation maps
+between intercept   -1  5490 voxels,  5333 in the within-group activation maps
+between intercept   -2   232 voxels,   232 in the within-group activation maps
+between intercept   -3    30 voxels,     0 in the within-group activation maps
+between intercept   -4    25 voxels,     0 in the within-group activation maps
+between intercept   -5    13 voxels,    13 in the within-group activation maps
+between modality    -1   293 voxels,   293 in the within-group activation maps, in between intercept: -1 239
+between modality    -2   264 voxels,   264 in the within-group activation maps, in between intercept: none
+between age         +1   819 voxels,   819 in the within-group activation maps, in between intercept: +1 1
+between age         +2   406 voxels,    61 in the within-group activation maps, in between intercept: +4 21

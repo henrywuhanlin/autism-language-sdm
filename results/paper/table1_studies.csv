@@ -1,0 +1,46 @@
+PaperID,paper,year,unit,merged,imaging,n_autistic,n_comparison,age_autistic,age_comparison,input,analyses
+522,Muller 1999,1999,522_s1,False,PET,5,5,26.6,27.6,spoken,"C1, C2"
+502,Harris 2006,2006,502_s1,False,fMRI,14,22,36.0,31.0,written,"C1, C2"
+1902,Kana 2006,2006,1902_s1,False,fMRI,12,13,22.5,20.3,written,between
+1534,Wang 2006,2006,1534_s1,False,fMRI,18,18,11.9,11.9,spoken,"C1, C2"
+108,Gaffrey 2007,2007,M_108_370,True,fMRI,10,10,26.1,25.3,written,"C1, C2, between"
+1777,Wang 2007,2007,1777_s1,False,fMRI,18,18,12.5,11.8,spoken,"C1, C2"
+363,Kleinhans 2008,2008,363_s1,False,fMRI,14,14,23.79,22.41,spoken,"C1, C2, between"
+1048,Knaus 2008,2008,1048_s1,False,fMRI,12,12,15.46,14.94,written,"C1, C2"
+2179,Mason 2008,2008,2179_s1,False,fMRI,18,18,26.5,27.4,written,"C1, C2"
+3035,Tesink 2009,2009,M_3035_1550,True,fMRI,24,24,26.3,26.2,spoken,"C1, C2, between (null)"
+772,Anderson 2010,2010,772_s1,False,fMRI,26,15,21.7,22.5,spoken,"C1, C2"
+1891,Groen 2010,2010,1891_s1,False,fMRI,16,26,15.3,15.7,spoken,"C1, C2, between"
+2102,Hesling 2010,2010,2102_s1,False,fMRI,8,8,23.38,23.05,spoken,"C1, C2, between"
+1653,Scott-Van Zeeland 2010,2010,1653_s1,False,fMRI,18,18,12.62,11.64,spoken,"C1, C2, between"
+3003,Catarino 2011,2011,3003_s1,False,fMRI,12,12,27.0,34.0,written,"C1, C2, between (null)"
+2118,Mizuno 2011,2011,2118_s1,False,fMRI,15,15,24.7,24.7,written,"C1, C2, between"
+1550,Tesink 2011,2011,M_3035_1550,True,fMRI,24,24,26.3,26.2,spoken,"C1, C2, between (null)"
+3008,Eigsti 2012,2012,3008_s1,False,fMRI,16,11,13.7,13.7,spoken,"C1, C2, between"
+227,Hubbard 2012,2012,227_s1,False,fMRI,10,10,13.1,12.1,spoken,"C1, C2"
+2051,Kana 2012,2012,2051_s1,False,fMRI,16,16,20.0,21.6,written,between
+1596,Lai 2012,2012,1596_s1,False,fMRI,12,21,12.4,10.72,spoken,"C2, between"
+370,Shen 2012,2012,M_108_370,True,fMRI,14,14,24.1,24.2,written,"C1, C2, between"
+3007,Doyle-Thomas 2013,2013,3007_s1,False,fMRI,18,16,14.94,14.69,spoken,"C1, C2, between"
+3011,Gebauer 2014,2014,3011_s1,False,fMRI,19,20,26.16,24.45,spoken,between
+505,Han 2014,2014,505_s1,False,fMRI,10,10,16.03333333333333,14.9,written,between
+1407,Moseley 2015,2015,1407_s1,False,fMRI,18,18,30.4,28.6,written,between
+822,Chen 2016,2016,M_822_808,True,fMRI,37,35,13.3,13.3,written,"C1, C2, between"
+2099,Murdaugh 2016,2016,2099_s1,False,fMRI,26,19,10.9,10.6,written,"C1, C2, between"
+3031,Schelinski 2016,2016,3031_s1,False,fMRI,16,16,33.75,33.69,spoken,"C1, C2, between"
+1635,Chouinard 2017,2017,1635_s1,False,fMRI,12,12,32.4,33.0,spoken,"C1, C2, between"
+1574,Kana 2017,2017,1574_s1,False,fMRI,15,15,21.63,27.25,written,"C1, C2, between"
+337,Knaus 2017,2017,337_s1,False,fMRI,15,19,13.57,12.64,written,"C1, C2, between (null)"
+3013,Green 2018,2018,3013_s1,False,fMRI,15,16,14.09,14.97,spoken,"C1, C2"
+121,Kim 2018,2018,121_s1,False,fMRI,15,18,9.66,10.47,written,between
+402,Tietze 2019,2019,402_s1,False,fMRI,16,16,39.5,33.75,spoken,between
+1940,Hernandez 2020,2020,1940_s1,False,fMRI,26,28,13.75,13.78,spoken,"C1, C2"
+808,Fan 2021,2021,M_822_808,True,fMRI,61,67,12.663934426229508,12.78507462686567,written,"C1, C2, between"
+503,Lin 2021,2021,503_s1,False,fMRI,21,24,27.86,27.83,spoken,between (null)
+1563,Graves 2022,2022,M_1554_1563,True,fMRI,19,22,20.8,21.3,written,"C1, C2, between"
+3023,Leipold 2023,2023,3023_s1,False,fMRI,22,21,10.73,10.71,spoken,between
+220,O'Brien 2023,2023,220_s1,False,fMRI,23,28,12.2,11.9,spoken,between (null)
+1836,Schelinski 2023,2023,1836_s1,False,fMRI,17,17,30.53,31.35,spoken,"C1, C2, between (null)"
+1542,Ross 2024,2024,1542_s1,False,fMRI,41,41,19.51,18.93,spoken,"C1, C2"
+809,Lin 2025,2025,809_s1,False,fMRI,54,56,12.25555555555555,11.94267857142857,written,between (null)
+1554,McCabe 2025,2025,M_1554_1563,True,fMRI,19,21,20.3,21.7,written,"C1, C2, between"

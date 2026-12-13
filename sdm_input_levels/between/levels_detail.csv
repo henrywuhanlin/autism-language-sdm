@@ -1,0 +1,5 @@
+name,moderator,model,hyp,level_value,variable_mean,studies_at_level,studies_in_model
+spoken,modality,modality+age,1+0.4667+0,1.0,0.5333,16,30
+written,modality,written+age,1+0.5333+0,1.0,0.4667,14,30
+pediatric,age,modality+negage,1+0+8.0226,12.77,-20.7903,13,30
+adult,age,modality+age,1+0+6.135,26.93,20.7903,17,30

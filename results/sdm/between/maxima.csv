@@ -1,0 +1,54 @@
+analysis,map,direction,cluster,maximum,x,y,z,sdm_z,g,p_tfce_fwe,i2_pct,sdm_label,label
+between,intercept,autistic > non-autistic,+1,1,42,10,-20,4.1877970695495605,0.3538954257965088,0.0040000081062316895,9.624979019165039,"Right temporal pole, superior temporal gyrus",R Temporal Pole
+between,intercept,autistic > non-autistic,+1,2,56,14,-8,4.092482089996338,0.36642223596572876,0.008000016212463379,32.96799087524414,"Right temporal pole, superior temporal gyrus, BA 38",R Temporal Pole
+between,intercept,autistic > non-autistic,+1,3,46,16,-8,4.038349628448486,0.3447241187095642,0.008000016212463379,11.977008819580078,Right insula,R Temporal Pole
+between,intercept,autistic > non-autistic,+1,4,46,6,4,3.916977882385254,0.31688258051872253,0.014999985694885254,5.482977390289307,"Right insula, BA 48",R Central Opercular Cortex
+between,intercept,autistic > non-autistic,+1,5,46,8,-4,3.725656032562256,0.3491571545600891,0.015999972820281982,28.95408821105957,"Right insula, BA 48",R Insular Cortex
+between,intercept,autistic > non-autistic,+1,6,60,2,-4,3.5659408569335938,0.33739879727363586,0.02399998903274536,29.697519302368164,"Right superior temporal gyrus, BA 38",R STG anterior
+between,intercept,autistic > non-autistic,+1,7,52,8,-18,3.4424021244049072,0.2900110185146332,0.018000006675720215,4.567578315734863,"Right temporal pole, superior temporal gyrus, BA 38",R Temporal Pole / STS contested (23% sulcal)
+between,intercept,autistic > non-autistic,+2,1,-22,6,54,5.144168376922607,0.4445008933544159,0.014999985694885254,25.090805053710938,"Left middle frontal gyrus, BA 8",L Superior Frontal Gyrus
+between,intercept,autistic > non-autistic,+3,1,60,-42,-10,5.370138168334961,0.4409369230270386,0.014999985694885254,10.566731452941895,"Right inferior temporal gyrus, BA 20",R MTG temporooccipital
+between,intercept,autistic > non-autistic,+4,1,16,-74,44,4.332475185394287,0.3494410812854767,0.03799998760223389,0.13135641813278198,"Right precuneus, BA 7",R Lateral Occipital superior
+between,intercept,non-autistic > autistic,-1,1,-58,-16,12,-5.764875411987305,-0.47248366475105286,0.0009999871253967285,2.678055763244629,"Left superior temporal gyrus, BA 48",L Central Opercular Cortex
+between,intercept,non-autistic > autistic,-1,2,-50,30,4,-5.751375675201416,-0.46538954973220825,0.0009999871253967285,5.509032726287842,"Left inferior frontal gyrus, triangular part, BA 45",L IFG pars triangularis
+between,intercept,non-autistic > autistic,-1,3,-60,-24,6,-5.470850467681885,-0.4296180009841919,0.0009999871253967285,1.0709569454193115,"Left superior temporal gyrus, BA 22",L Planum Temporale
+between,intercept,non-autistic > autistic,-1,4,-36,18,0,-5.361588954925537,-0.42436835169792175,0.0009999871253967285,2.6288139820098877,"Left insula, BA 47",L Insular Cortex
+between,intercept,non-autistic > autistic,-1,5,-44,26,42,-5.29773473739624,-0.4409712851047516,0.0009999871253967285,18.01099395751953,"Left middle frontal gyrus, BA 9",L Middle Frontal Gyrus
+between,intercept,non-autistic > autistic,-1,6,-50,-34,0,-5.1468634605407715,-0.43388232588768005,0.0009999871253967285,13.802793502807617,"Left middle temporal gyrus, BA 21",L STS (HCP-MMP1 95% sulcal)
+between,intercept,non-autistic > autistic,-1,7,-58,-40,-2,-4.748818874359131,-0.39432376623153687,0.0009999871253967285,9.056962966918945,"Left middle temporal gyrus, BA 21",L STS (HCP-MMP1 88% sulcal)
+between,intercept,non-autistic > autistic,-1,8,-66,-32,2,-4.60493803024292,-0.39123019576072693,0.0009999871253967285,8.261258125305176,"Left middle temporal gyrus, BA 21",L STG posterior
+between,intercept,non-autistic > autistic,-1,9,-54,2,8,-4.579444408416748,-0.3738270699977875,0.0009999871253967285,0.2557345926761627,"Left rolandic operculum, BA 48",L Precentral Gyrus
+between,intercept,non-autistic > autistic,-1,10,-58,-6,6,-4.425060749053955,-0.34912818670272827,0.0009999871253967285,0.836640477180481,"Left superior temporal gyrus, BA 48",L Central Opercular Cortex
+between,intercept,non-autistic > autistic,-1,11,-44,-10,2,-4.404539108276367,-0.35691121220588684,0.0009999871253967285,0.6621853113174438,"Left insula, BA 48",L Insular Cortex
+between,intercept,non-autistic > autistic,-1,12,-54,-30,-6,-4.377574443817139,-0.38952550292015076,0.0009999871253967285,12.892339706420898,"Left middle temporal gyrus, BA 21",L STS (HCP-MMP1 100% sulcal)
+between,intercept,non-autistic > autistic,-1,13,-38,-20,0,-4.3523736000061035,-0.3388049006462097,0.0009999871253967285,2.3004205226898193,"Left insula, BA 48",L Insular Cortex
+between,intercept,non-autistic > autistic,-1,14,-50,14,4,-4.140732765197754,-0.3312462568283081,0.0009999871253967285,0.5174161791801453,"Left inferior frontal gyrus, opercular part, BA 48",L IFG pars opercularis
+between,intercept,non-autistic > autistic,-1,15,-50,26,18,-3.904794931411743,-0.2922380268573761,0.0009999871253967285,0.04596193879842758,"Left inferior frontal gyrus, triangular part, BA 45",L IFG pars triangularis
+between,intercept,non-autistic > autistic,-1,16,-48,-12,52,-3.6495115756988525,-0.3320174813270569,0.010999977588653564,25.526948928833008,"Left postcentral gyrus, BA 6",L Precentral Gyrus
+between,intercept,non-autistic > autistic,-1,17,-46,-2,44,-3.4982998371124268,-0.2843445837497711,0.010999977588653564,1.283717155456543,"Left precentral gyrus, BA 6",L Precentral Gyrus
+between,intercept,non-autistic > autistic,-1,18,-50,6,36,-3.484407424926758,-0.26167377829551697,0.017000019550323486,0.5672026872634888,"Left precentral gyrus, BA 6",L Precentral Gyrus
+between,intercept,non-autistic > autistic,-1,19,-40,-14,44,-3.427804470062256,-0.3256300091743469,0.013000011444091797,23.243940353393555,"Left postcentral gyrus, BA 6",L Precentral Gyrus
+between,intercept,non-autistic > autistic,-1,20,-40,-16,54,-3.276859760284424,-0.34102752804756165,0.010999977588653564,40.68810272216797,"Left precentral gyrus, BA 6",L Precentral Gyrus
+between,intercept,non-autistic > autistic,-1,21,-34,20,-16,-3.2276451587677,-0.2793067693710327,0.010999977588653564,1.1345717906951904,"Left inferior frontal gyrus, orbital part, BA 38",L Frontal Orbital Cortex
+between,intercept,non-autistic > autistic,-1,22,-58,-48,10,-3.0476181507110596,-0.2760585844516754,0.0009999871253967285,0.5318236947059631,"Left middle temporal gyrus, BA 22",L Supramarginal posterior
+between,intercept,non-autistic > autistic,-1,23,-44,26,28,-2.9467034339904785,-0.23626531660556793,0.010999977588653564,0.12035349756479263,"Left inferior frontal gyrus, triangular part, BA 48",L Middle Frontal Gyrus
+between,intercept,non-autistic > autistic,-1,24,-46,10,42,-2.8279144763946533,-0.2571563124656677,0.029999971389770508,27.79935646057129,"Left precentral gyrus, BA 9",L Middle Frontal Gyrus
+between,intercept,non-autistic > autistic,-1,25,-42,30,-14,-2.7318694591522217,-0.21359895169734955,0.021000027656555176,0.027208516374230385,"Left inferior frontal gyrus, orbital part, BA 47",L Frontal Orbital Cortex
+between,intercept,non-autistic > autistic,-2,1,-14,12,6,-4.912045955657959,-0.3855312466621399,0.003000020980834961,2.562838315963745,Left anterior thalamic projections,unlabelled
+between,intercept,non-autistic > autistic,-2,2,-10,12,14,-4.865742206573486,-0.36988842487335205,0.003000020980834961,1.4211786985397339,Left caudate nucleus,unlabelled
+between,intercept,non-autistic > autistic,-2,3,-12,4,16,-4.851581573486328,-0.38692706823349,0.003000020980834961,3.7788612842559814,Left anterior thalamic projections,unlabelled
+between,intercept,non-autistic > autistic,-2,4,-8,-2,4,-4.435308933258057,-0.3567715585231781,0.00700002908706665,2.3379602432250977,(undefined),unlabelled
+between,intercept,non-autistic > autistic,-3,1,30,50,20,-5.0691657066345215,-0.38426995277404785,0.027000010013580322,6.2390875816345215,"Right middle frontal gyrus, BA 46",R Frontal Pole
+between,intercept,non-autistic > autistic,-4,1,10,12,8,-4.975578308105469,-0.4004320502281189,0.027000010013580322,5.53328800201416,Right anterior thalamic projections,unlabelled
+between,intercept,non-autistic > autistic,-5,1,-4,6,60,-4.736976146697998,-0.38903576135635376,0.038999974727630615,3.0191359519958496,"Left supplementary motor area, BA 6",L SMA (juxtapositional lobule)
+between,modality,g higher in written studies,-1,1,-50,-8,2,-2.1084437370300293,-0.34795936942100525,0.003000020980834961,1.0765948295593262,,L Planum Polare
+between,modality,g higher in written studies,-2,1,-2,-40,24,-2.338531732559204,-0.3896438479423523,0.003000020980834961,6.023366928100586,,L Cingulate posterior
+between,modality,g higher in written studies,-2,2,0,-50,16,-2.1845130920410156,-0.42819756269454956,0.0040000081062316895,28.834327697753906,,L Cingulate posterior
+between,modality,g higher in written studies,-2,3,4,-40,30,-2.0623462200164795,-0.3301205039024353,0.0040000081062316895,2.6297104358673096,,R Cingulate posterior
+between,age,g increases with age,+1,1,58,-8,0,2.541616201400757,0.028239242732524872,0.001999974250793457,15.553755760192871,Corpus callosum,R Heschl's Gyrus
+between,age,g increases with age,+1,2,52,-18,-10,2.191347360610962,0.024807186797261238,0.001999974250793457,22.723012924194336,"Right middle temporal gyrus, BA 22",R STS (HCP-MMP1 99% sulcal)
+between,age,g increases with age,+1,3,46,-8,-4,1.9332799911499023,0.02639635279774666,0.00700002908706665,38.18415451049805,"Right insula, BA 48",R Planum Polare
+between,age,g increases with age,+1,4,50,4,-14,1.6548738479614258,0.025737345218658447,0.02499997615814209,59.1505126953125,"Right temporal pole, superior temporal gyrus, BA 21",R Planum Polare / STS contested (32% sulcal)
+between,age,g increases with age,+2,1,14,-78,40,2.611415147781372,0.02736097387969494,0.001999974250793457,0.31619781255722046,"Right cuneus cortex, BA 19",R Lateral Occipital superior
+between,age,g increases with age,+2,2,22,-80,40,2.2328624725341797,0.02435150556266308,0.0040000081062316895,1.2717384099960327,"Right superior occipital gyrus, BA 19",R Lateral Occipital superior
+between,age,g increases with age,+2,3,22,-86,32,2.180253028869629,0.02773495391011238,0.009999990463256836,33.201171875,"Right superior occipital gyrus, BA 19",R Lateral Occipital superior

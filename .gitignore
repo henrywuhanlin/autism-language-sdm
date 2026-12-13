@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+sdm_output/
+sdm_output_levels/
+figures/
+external/*
+!external/README.md
