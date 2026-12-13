@@ -117,4 +117,19 @@ International (CC BY 4.0). Third-party software and atlases (`external/`) keep t
 
 ## Citation
 
-Please cite the article when using these data or code.
+If you use these data, maps or code, please cite:
+
+Wu, H., Xiao, B., & He, Q. (2026). Language processing in the autistic brain: A meta-analysis of neuroimaging studies across modalities and age. *arXiv*. https://doi.org/10.48550/arXiv.2611.11927
+
+```bibtex
+@misc{wu2026autismlanguage,
+  title         = {Language processing in the autistic brain: A meta-analysis of neuroimaging studies across modalities and age},
+  author        = {Wu, Hanlin and Xiao, Bei and He, Qingxi},
+  year          = {2026},
+  eprint        = {2611.11927},
+  archivePrefix = {arXiv},
+  primaryClass  = {q-bio.NC},
+  doi           = {10.48550/arXiv.2611.11927},
+  url           = {https://arxiv.org/abs/2611.11927}
+}
+```

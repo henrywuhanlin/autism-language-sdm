@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use these data, maps, or code, please cite the preprint below."
+type: dataset
+title: "Language processing in the autistic brain: data, code and results"
+authors:
+  - family-names: "Wu"
+    given-names: "Hanlin"
+    affiliation: "Department of Linguistics and Modern Languages, The Chinese University of Hong Kong"
+  - family-names: "Xiao"
+    given-names: "Bei"
+    affiliation: "Department of Linguistics and Modern Languages, The Chinese University of Hong Kong"
+  - family-names: "He"
+    given-names: "Qingxi"
+    affiliation: "Department of Linguistics and Modern Languages, The Chinese University of Hong Kong"
+repository-code: "https://github.com/henrywuhanlin/autism-language-sdm"
+preferred-citation:
+  type: article
+  title: "Language processing in the autistic brain: A meta-analysis of neuroimaging studies across modalities and age"
+  authors:
+    - family-names: "Wu"
+      given-names: "Hanlin"
+    - family-names: "Xiao"
+      given-names: "Bei"
+    - family-names: "He"
+      given-names: "Qingxi"
+  year: 2026
+  journal: "arXiv"
+  doi: "10.48550/arXiv.2611.11927"
+  url: "https://arxiv.org/abs/2611.11927"
